@@ -1,0 +1,15 @@
+{
+  "name": "com.luvikung.luviinspector",
+  "displayName": "Luvi Inspector",
+  "description": "A custom light-weight Inspector for Unity",
+  "version": "1.0.0",
+  "unity": "6000.0",
+  "keywords": [
+    "custom",
+    "inspector",
+    "unity"
+  ],
+  "author": "Thanut Panichyotai",
+  "license": "MIT",
+  "dependencies": {}
+}

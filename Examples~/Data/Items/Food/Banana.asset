@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df2fa894fd214a0458b697d3a2aefd11, type: 3}
+  m_Name: Banana
+  m_EditorClassIdentifier: Assembly-CSharp::LuviKunG.Inspector.Examples.ItemFoodData
+  m_itemId: banana
+  m_itemName: Banana
+  m_itemDescription: A yellow, loaded slapstick weapon. Great for a quick snack;
+    even better for dropping on the floor to send enemies sliding into next week.
+  m_itemIcon: {fileID: 21300000, guid: ce713f2ba5ed8cb4c8a36d7669fce07e, type: 3}
+  m_canSell: 1
+  m_sellPrice: 5
+  m_canBuy: 1
+  m_buyPrice: 10
+  m_weight: 5
+  m_stamina: 20
+  m_health: 10
+  m_isRipe: 1
