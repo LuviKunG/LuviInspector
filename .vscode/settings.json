@@ -48,5 +48,5 @@
         "*.shader": "shaderlab",
         "*.inputactions": "json"
     },
-    "dotnet.defaultSolution": "luvi-inspector.slnx"
+    "dotnet.defaultSolution": "LuviInspector.slnx"
 }
