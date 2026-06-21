@@ -11,5 +11,16 @@
   ],
   "author": "Thanut Panichyotai",
   "license": "CC BY-NC-ND 4.0",
-  "dependencies": {}
+  "dependencies": {},
+  "samples": [
+    {
+      "displayName": "Example",
+      "description": "A complete item-browser scene backed by ScriptableObject assets, demonstrating nested [Category] foldouts, [DisplayCondition] conditional fields, and [Note] annotations using the [LuviInspector] attribute.",
+      "path": "Examples~"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LuviKunG/LuviInspector.git"
+  }
 }
